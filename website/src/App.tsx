@@ -1,11 +1,9 @@
 import React, { Suspense, lazy } from 'react';
 import { Routes, Route, Navigate, useLocation } from 'react-router-dom';
-import Home from './pages/Home.tsx';
 import Desktop from './pages/Desktop.tsx';
 import DesktopBgPreview from './pages/DesktopBgPreview.tsx';
 import Showcase from './pages/Showcase.tsx';
 import Next from './pages/Next.tsx';
-import RoadmapPage from './pages/RoadmapPage.tsx';
 import DocsLayout from './pages/docs/DocsLayout.tsx';
 import DocsIndex from './pages/docs/DocsIndex.tsx';
 import Install from './pages/docs/Install.tsx';
@@ -72,11 +70,17 @@ function SubpageLayout({ children }: { children: React.ReactNode }) {
   );
 }
 
+function ReturnToKaio() {
+  React.useEffect(() => {
+    window.location.replace(window.location.pathname === '/roadmap' ? '/roadmap' : '/');
+  }, []);
+  return null;
+}
+
 export const App: React.FC = () => {
   return (
     <Routes>
-      {/* Main Home Page strictly preserved */}
-      <Route path="/" element={<Home />} />
+      <Route path="/" element={<ReturnToKaio />} />
 
       {/* Fully integrated native pages with subpage chrome */}
       <Route
@@ -111,14 +115,7 @@ export const App: React.FC = () => {
           </SubpageLayout>
         }
       />
-      <Route
-        path="/roadmap"
-        element={
-          <SubpageLayout>
-            <RoadmapPage />
-          </SubpageLayout>
-        }
-      />
+      <Route path="/roadmap" element={<ReturnToKaio />} />
       <Route
         path="/docs"
         element={

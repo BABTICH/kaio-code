@@ -1,0 +1,20 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 665 85" role="img" aria-label="Kaio Code">
+  <!-- A sunrise terminal, echoing the landscape beneath the footer. -->
+  <rect x="1" y="4" width="83" height="77" rx="17" fill="#ff5925"/>
+  <path d="M1 28v-7A17 17 0 0 1 18 4h49a17 17 0 0 1 17 17v7Z" fill="#ffbd29"/>
+  <path d="M1 28h83v13H1z" fill="#ff8a19"/>
+  <path d="m22 29 15 15-15 15m22 0h18" fill="none" stroke="#171313" stroke-width="8" stroke-linecap="square" stroke-linejoin="miter"/>
+  <!-- Outlined lettering keeps the proportions independent of installed fonts. -->
+  <g fill="none" stroke="#fff9ef" stroke-width="9.5">
+    <path d="M114 12v61m2-25 34-36m-20 22 25 39"/>
+    <path d="M193 73V43c0-10-6-14-15-14-8 0-14 4-15 10m30 5c-4 3-12 3-20 5-8 1-12 5-12 11 0 7 5 10 12 10 10 0 20-6 20-15"/>
+    <path d="M210 25v48"/>
+    <circle cx="210" cy="13" r="5.7" stroke="none" fill="#fff9ef"/>
+    <ellipse cx="244" cy="49" rx="19" ry="21"/>
+    <path d="M336 31c-2-11-10-17-22-17-16 0-26 11-26 28s10 28 26 28c12 0 20-6 22-17"/>
+    <ellipse cx="365" cy="49" rx="19" ry="21"/>
+    <path d="M429 11v62"/>
+    <ellipse cx="411" cy="49" rx="18" ry="21"/>
+    <path d="M443 48h37c0-12-7-20-18-20-12 0-19 9-19 21 0 13 7 21 20 21 8 0 14-4 17-10"/>
+  </g>
+</svg>

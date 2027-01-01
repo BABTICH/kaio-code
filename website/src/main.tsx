@@ -1,13 +1,13 @@
-import React from 'react';
-import ReactDOM from 'react-dom/client';
-import { BrowserRouter } from 'react-router-dom';
-import App from './App.tsx';
-import './index.css';
+import { createRoot } from 'react-dom/client';
 
-ReactDOM.createRoot(document.getElementById('root')!).render(
-  <React.StrictMode>
-    <BrowserRouter>
-      <App />
-    </BrowserRouter>
-  </React.StrictMode>
-);
+const path = location.pathname.replace(/\/+$/, '');
+if (
+  /^\/(docs|preview|showcase|desktop|desktop-bg-preview|next)(\/|$)/.test(path)
+) {
+  // Keep bookmarked Kaioken pages accessible with their original styles.
+  void import('./legacy');
+} else {
+  import('./KaioCode').then(({ default: KaioCode }) => {
+    createRoot(document.getElementById('root')!).render(<KaioCode />);
+  });
+}
