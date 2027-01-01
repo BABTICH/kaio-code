@@ -13,7 +13,7 @@ import {
 } from 'lucide-react';
 import './kaio.css';
 
-const repo = 'https://github.com/BABTICH/kaioken';
+const repo = 'https://github.com/BABTICH/kaio-code';
 const links = ['Product', 'Memory', 'Cloud', 'Architecture', 'Roadmap'];
 const agentGroups = [
   {
