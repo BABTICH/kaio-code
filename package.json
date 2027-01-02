@@ -1,6 +1,17 @@
 {
-  "name": "kaioken",
-  "version": "2.0.0",
+  "name": "kaio-code-workspace",
   "private": true,
-  "description": "The repository that knows your code"
+  "packageManager": "pnpm@11.10.0",
+  "scripts": {
+    "dev:daemon": "cargo run -p kaio-daemon",
+    "dev:desktop": "pnpm --filter @kaio/desktop tauri dev",
+    "build:desktop": "pnpm --filter @kaio/desktop build",
+    "build:rust": "cargo build --workspace",
+    "build": "pnpm build:desktop && pnpm build:rust",
+    "typecheck": "pnpm --filter @kaio/desktop typecheck",
+    "test:desktop": "pnpm --filter @kaio/desktop test",
+    "test:rust": "cargo test --workspace",
+    "test": "pnpm test:desktop && pnpm test:rust",
+    "lint:rust": "cargo clippy --workspace --all-targets -- -D warnings"
+  }
 }

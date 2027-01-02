@@ -1,0 +1,33 @@
+[package]
+name = "kaio-daemon"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lib]
+name = "kaio_daemon"
+path = "src/lib.rs"
+
+[[bin]]
+name = "kaio-daemon"
+path = "src/main.rs"
+
+[dependencies]
+axum.workspace = true
+clap.workspace = true
+kaio-adapters = { path = "../kaio-adapters" }
+kaio-memory = { path = "../kaio-memory" }
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+tower.workspace = true
+tower-http.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+uuid.workspace = true
+
+[lints]
+workspace = true
